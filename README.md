@@ -22,7 +22,7 @@ Slow graphics card? Add `&dpr=1` to the address. Made for laptops and desktops w
 ## Credits
 
 - Story, texts and videos: Pathway of Light. The videos play from YouTube.
-- 3D world, figures and animals: built by [70cacao](https://github.com/70cacao) in Blender, by script. 70cacao also makes [Orynex](https://orynex.pages.dev/), an AI assistant for Windows 11.
+- 3D world, figures and animals: built by 70cacao in Blender, by script.
 - Textures and sky: Poly Haven, CC0.
 - Rendering: three.js (MIT), loaded from the jsDelivr CDN.
 
